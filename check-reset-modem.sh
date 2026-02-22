@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-BRIDGE_IP="192.168.10.140"
-API_KEY="K7pELVL6OmyTtDzT66f1xYojmtc0vxHb92EJ33bu"
+BRIDGE_IP="<IPADDRESS>"
+API_KEY="<APIKEY>"
 BASE_URL="http://${BRIDGE_IP}/api/${API_KEY}"
 
-PING_TARGET="72.72.72.72"
+PING_TARGET="1.1.1.1"
 LIGHT_ID=46
 FAILURE_FILE="/tmp/hue-modem-failures"
 MAX_FAILURES=3
