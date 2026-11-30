@@ -1,0 +1,12 @@
+# Copy to check-reset-modem.conf (next to the script) and fill in.
+# Only BRIDGE_IP and API_KEY are required; the rest show their defaults.
+
+BRIDGE_IP="192.168.10.140"
+API_KEY="your-hue-api-key"
+
+#PING_TARGET="1.1.1.1"
+#LIGHT_ID=46
+#MAX_FAILURES=3
+#REBOOT_WAIT=15
+#FAILURE_FILE="/tmp/hue-modem-failures"
+#REBOOT_MARKER="/tmp/hue-modem-rebooting"
